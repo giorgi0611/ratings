@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.container{
+    display:flex;
+    gap: 50px;
+}
+.container span{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: x-large;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    width: 471px;
+}
+.buttons button{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(61, 61, 255);
+    border: none;
+    border-radius: 6px;
+    font-size: larger;
+}
+.active{
+    border: 3px solid blue;
+    color: blue;
+}
+#active{
+    border: 3px solid blue;
+    color: blue;
+}
